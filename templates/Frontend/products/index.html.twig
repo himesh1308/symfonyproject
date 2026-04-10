@@ -1,0 +1,163 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Products{% endblock %}
+
+{% block body %}
+
+<div id="breadcrumbs">
+    <div class="container">
+        <ul>
+            <li><a href="{{ path('app_index') }}">Home</a></li>
+            <li>Product results</li>
+        </ul>
+    </div>
+</div>
+
+<div id="body">
+    <div class="container">
+
+        <div class="pagination">
+            <ul>
+                <li><a href="#"><span class="ico-prev"></span></a></li>
+                <li><a href="#">1</a></li>
+                <li class="active"><a href="#">2</a></li>
+                <li><a href="#">3</a></li>
+                <li><a href="#">4</a></li>
+                <li><a href="#">5</a></li>
+                <li><a href="#"><span class="ico-next"></span></a></li>
+            </ul>
+        </div>
+
+        <div class="products-wrap">
+
+            <aside id="sidebar">
+                <div class="widget">
+                    <h3>Products per page:</h3>
+                    <fieldset>
+                        <input checked type="checkbox"> <label>8</label>
+                        <input type="checkbox"> <label>16</label>
+                        <input type="checkbox"> <label>32</label>
+                    </fieldset>
+                </div>
+
+                <div class="widget">
+                    <h3>Sort by:</h3>
+                    <fieldset>
+                        <input checked type="checkbox"> <label>Popularity</label>
+                        <input type="checkbox"> <label>Date</label>
+                        <input type="checkbox"> <label>Price</label>
+                    </fieldset>
+                </div>
+
+                <div class="widget">
+                    <h3>Condition:</h3>
+                    <fieldset>
+                        <input checked type="checkbox"> <label>New</label>
+                        <input type="checkbox"> <label>Used</label>
+                    </fieldset>
+                </div>
+
+                <div class="widget">
+                    <h3>Price range:</h3>
+                    <fieldset>
+                        <div id="price-range"></div>
+                    </fieldset>
+                </div>
+            </aside>
+
+            <div id="content">
+                <section class="products">
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 1}) }}">
+                            <img src="{{ asset('images/11.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 1}) }}">Lorem ipsum dolor</a></h3>
+                        <h4>$990.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 2}) }}">
+                            <img src="{{ asset('images/12.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 2}) }}">Cupidatat non proident</a></h3>
+                        <h4>$1 200.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 3}) }}">
+                            <img src="{{ asset('images/13.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 3}) }}">Duis aute irure</a></h3>
+                        <h4>$2 650.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 4}) }}">
+                            <img src="{{ asset('images/14.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 4}) }}">Magna aliqua</a></h3>
+                        <h4>$3 500.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 5}) }}">
+                            <img src="{{ asset('images/15.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 5}) }}">Lorem ipsum dolor</a></h3>
+                        <h4>$1 500.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 6}) }}">
+                            <img src="{{ asset('images/1.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 6}) }}">Cupidatat non proident</a></h3>
+                        <h4>$3 200.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 7}) }}">
+                            <img src="{{ asset('images/16.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 7}) }}">Duis aute irure</a></h3>
+                        <h4>$2 650.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                    <article>
+                        <a href="{{ path('app_product', {'id': 8}) }}">
+                            <img src="{{ asset('images/17.jpg') }}" alt="">
+                        </a>
+                        <h3><a href="{{ path('app_product', {'id': 8}) }}">Magna aliqua</a></h3>
+                        <h4>$3 500.00</h4>
+                        <a href="{{ path('app_cart') }}" class="btn-add">Add to cart</a>
+                    </article>
+
+                </section>
+            </div>
+
+        </div>
+
+        <div class="pagination">
+            <ul>
+                <li><a href="#"><span class="ico-prev"></span></a></li>
+                <li><a href="#">1</a></li>
+                <li class="active"><a href="#">2</a></li>
+                <li><a href="#">3</a></li>
+                <li><a href="#">4</a></li>
+                <li><a href="#">5</a></li>
+                <li><a href="#"><span class="ico-next"></span></a></li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
